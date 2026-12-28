@@ -1,0 +1,6 @@
+{
+  "name": "Papilio",
+  "description": "An interactive scroll-driven landing page featuring an animated 3D butterfly, smooth multi-layer parallax, and vibrant continuous color transitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

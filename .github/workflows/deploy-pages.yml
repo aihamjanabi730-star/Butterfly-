@@ -2,7 +2,7 @@ name: Deploy Papilio to GitHub Pages
 
 on:
   push:
-    branches: [papilio/immersive-rebuild]
+    branches: [main, papilio/immersive-rebuild]
   workflow_dispatch:
 
 permissions:
